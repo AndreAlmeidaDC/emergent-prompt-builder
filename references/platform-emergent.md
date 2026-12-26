@@ -1,11 +1,16 @@
 # Platform Reference — Emergent
 
-**Última verificação:** 2026-09-02, documentação oficial do Emergent.
+**Última verificação:** 2026-12-26, documentação oficial do Emergent.
 
 Emergent oferece agentes principais selecionáveis, sub-agentes com contexto filtrado, preview, testes, GitHub, deployment, rollback/forking, MCP, custom agents e um Mobile Agent baseado em Expo. Disponibilidade, nomes, planos, custos e limites mudam; revalide antes de decidir.
 
 Fontes oficiais principais:
 
+- https://emergent.sh/docs/talk-it-through
+- https://emergent.sh/docs/when-something-breaks
+- https://help.emergent.sh/understanding-models-e1-e2-e3-maxx
+- https://emergent.sh/glossary/e-3-agent
+- https://emergent.sh/glossary/maxx-mode
 - https://help.emergent.sh/first-app
 - https://help.emergent.sh/context-limits
 - https://help.emergent.sh/github-integration
@@ -16,24 +21,32 @@ Fontes oficiais principais:
 
 ## Escolha do agente
 
-A documentação atual apresenta agentes com perfis distintos, como E1, E1.5, E2, Prototype e Mobile. Não codifique uma tabela eterna. Na data do uso:
+Agente e modelo de linguagem são escolhas separadas. A documentação atual apresenta E1, E2, E3 e Mobile. **O agente é escolhido antes da primeira mensagem e vale para todo o job**; mudar exige outro job ou fork. Não codifique uma tabela eterna. Na data do uso:
 
 1. confirme opções disponíveis na conta/projeto;
 2. escolha pelo tipo de trabalho e risco;
 3. use o agente mais simples que consiga sustentar o contrato;
 4. registre por que foi escolhido;
-5. troque somente com checkpoint, savepoint e impacto de contexto conhecido.
+5. para trocar, salve no GitHub, registre o estado e abra um novo job ou fork.
 
 Heurística:
 
-- **Prototype:** validar direção ou interface descartável;
-- **E1:** desenvolvimento full-stack normal com testes;
-- **E1.5:** sessão longa que exige continuidade;
-- **E2:** arquitetura/bug difícil que justifica investigação mais intensa;
+- **E1:** padrão. Constrói passo a passo, com a pessoa conduzindo;
+- **E2:** quando o risco está nas integrações e é preciso provar que elas funcionam juntas;
+- **E3:** autônomo. Planeja em fases e comanda o E1 como sub-agente. Exige o contrato de
+  autonomia completo, porque a pessoa intervém menos;
 - **Mobile:** projeto Expo/React Native;
 - **custom/pro mode:** fluxo especializado com contrato explícito.
 
-Esses nomes são claims voláteis, não identidade permanente da skill.
+**Plan mode:** use no E1 e no E2 para obter proposta antes de construir. Ele não existe em
+sessões E3 e Brainstorm; nelas, peça o plano no próprio prompt e proíba a implementação até
+a aprovação.
+
+**Maxx mode:** planeja e valida mais, e consome bem mais créditos, sem multiplicador
+publicado. É do plano Pro. Defina um teto antes de ligar e reserve para o trecho complexo.
+
+Nomes como E1.5 e Prototype aparecem em material antigo. Esses nomes são claims voláteis, não
+identidade permanente da skill.
 
 ## Contrato de autonomia
 

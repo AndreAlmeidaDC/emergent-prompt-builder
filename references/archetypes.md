@@ -4,12 +4,14 @@ A escolha depende do projeto e deve ser revalidada nas documentações oficiais.
 
 | Plataforma | Use quando | Principal cuidado |
 |---|---|---|
-| Lovable | app web ou site experiencial com fluxo guiado, knowledge, planejamento e backend opcional | não delegar direção de marca nem publicar sem revisão |
-| v0 | app full-stack ou UI em ecossistema React/Next.js, Git-first, Vercel e sandbox | permissões do terminal, integração e produção |
-| Bolt | web ou Expo com execução JavaScript, Bolt Database ou Supabase | compatibilidade do ambiente, backend escolhido e consumo de tokens |
-| Base44 | app gerenciado, automações, entidades, agentes e connectors com desenvolvimento rápido | dependência das semânticas e serviços gerenciados; planejar saída |
-| Emergent | execução agentic de produtos web/mobile com ciclos mais autônomos | custo, convergência, modelo/agente e revisão do código produzido |
-| a0 | produto mobile-first com build, OTA e publicação iOS/Android | runtime, permissões, testes nativos e regras das stores |
+| Lovable | app web ou site experiencial com fluxo guiado, knowledge e backend opcional; app nativo Expo em beta | aprovar o plano já inicia o build; draft usa os dados reais; não delegar direção de marca nem publicar sem revisão |
+| v0 | app full-stack ou UI em ecossistema React/Next.js, Git-first, Vercel e sandbox | permissões do terminal, rede aberta e segredos no sandbox |
+| Bolt | web ou Expo com execução JavaScript, Bolt Database ou Supabase | permissões do banco, backend escolhido, exclusão em cascata e consumo de tokens |
+| Base44 | app gerenciado, automações, entidades, agentes e connectors com desenvolvimento rápido | dependência de serviços gerenciados; no sandbox, gravar já publica |
+| Emergent | execução agentic de produtos web/mobile com ciclos mais autônomos | agente fixo por job, custo, convergência e revisão do código produzido |
+| a0 | produto mobile-first com build, OTA e publicação iOS/Android | defasagem do runtime em relação ao Expo, testes nativos e regras das stores |
+
+Mobile deixou de ser exclusividade do a0: Lovable (beta), Bolt e Emergent também geram Expo/React Native. Compare maturidade de build, OTA e submissão, não só a geração da interface.
 
 ## Perguntas decisivas
 

@@ -1,7 +1,7 @@
 ---
 name: emergent-prompt-builder
 description: >
-  Guides planning, building, repairing, testing and releasing web or mobile products with the current Emergent agents. Use when the user mentions Emergent, E1/E1.5/E2, Prototype, Mobile Agent, Emergent GitHub, forking, MCP, custom agents or asks for structured Emergent prompts. Choose agent and autonomy according to the task, then control convergence, cost and release risk.
+  Guides planning, building, repairing, testing and releasing web or mobile products with the current Emergent agents. Use when the user mentions Emergent, E1/E2/E3, Maxx mode, Mobile Agent, Emergent GitHub, forking, MCP, custom agents or asks for structured Emergent prompts. Choose agent and autonomy according to the task, then control convergence, cost and release risk.
 license: MIT
 ---
 
@@ -11,13 +11,11 @@ This skill treats Emergent as an agentic development platform with selectable ma
 
 ## Origin version check
 
-Canonical source:
-
-```text
-https://github.com/AndreAlmeidaDC/emergent-prompt-builder
-```
-
-At meaningful use, follow `references/version-check.md`. Never self-update silently.
+Once per conversation, at the start of meaningful use, run `python3 scripts/skill_update.py check`
+(read-only, cached for 24h). If there is a newer version, summarize the changes, state the impact
+and offer the update. Apply it only after a yes. Without Python or network, use the local copy.
+Never self-update silently. Origin: https://github.com/AndreAlmeidaDC/emergent-prompt-builder.
+Details in `references/version-check.md`.
 
 ## Load order
 
@@ -29,6 +27,8 @@ At meaningful use, follow `references/version-check.md`. Never self-update silen
 ## Non-negotiable boundaries
 
 - Verify current agent availability and project state before recommending a model.
+- The agent is fixed for the life of a job. Choose it before the first message.
+- With an autonomous agent (E3), write the full autonomy contract first; Plan mode is not available there.
 - Define stop/escalation conditions; never count retries blindly.
 - Keep GitHub/savepoints and rollback current during long runs.
 - Review code and tests independently from the producing agent when risk is material.
@@ -41,6 +41,4 @@ Return only what is needed: agent-selection memo, project brief, phase plan, ato
 
 ## Change history
 
-| Date | Version | Change |
-|---|---|---|
-| 2026-09-02 | 2026.09.02 | Rebuilt for selectable Emergent agents, context/forking, GitHub, MCP, mobile, convergence control, independent verification and volatile cost claims. |
+Version 2026.12.26. Changes are listed in `CHANGELOG.md`.

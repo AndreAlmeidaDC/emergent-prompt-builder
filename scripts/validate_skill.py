@@ -11,7 +11,7 @@ def main():
     if not re.fullmatch(r"\d{4}\.\d{2}\.\d{2}",version): fail("bad version")
     if meta.get("origin_url")!="https://github.com/AndreAlmeidaDC/emergent-prompt-builder": fail("wrong origin")
     text="\n".join((ROOT/p).read_text() for p in REQ if p.endswith(".md"))
-    for token in [version,"E1.5","E2","Prototype","Mobile","forking","GitHub","MCP","stop conditions","independent"]:
+    for token in [version,"E2","E3","Maxx mode","Mobile","forking","GitHub","MCP","stop conditions","independent"]:
         if token.lower() not in text.lower(): fail("missing concept: "+token)
     stale=["São cinco agentes coordenados","máximo 4 prompts","regra das 2 tentativas","deploy ativo ~50 créditos/mês","harness-engineering-coding-agent/main/metadata.json"]
     for value in stale:
